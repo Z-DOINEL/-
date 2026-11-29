@@ -1513,6 +1513,24 @@
       "first_seen": "2026-11-17T20:20+00:00"
     },
     {
+      "id": "bd4567a2a2e9b77db54a305b5c7e3c2f",
+      "title": "2026海南（三亚）国际建筑装饰博览会（三亚建",
+      "link": "http://www.eshow365.com/zhanhui/html/216559_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "",
+      "summary": "",
+      "first_seen": "2026-11-29T19:49+00:00"
+    },
+    {
+      "id": "e38c8c6c9c8d528831b671d0080e382d",
+      "title": "2026第34届中国武汉茶业博览交易会暨2026咸宁",
+      "link": "http://www.eshow365.com/zhanhui/html/216591_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "",
+      "summary": "",
+      "first_seen": "2026-11-29T19:49+00:00"
+    },
+    {
       "id": "e2fe3ec1c9c877db26a6c96b532ef7b9",
       "title": "2026中国（长沙）私域电商生态博览会 暨聚牛",
       "link": "http://www.eshow365.com/zhanhui/html/210875_0.html",
@@ -1619,6 +1637,60 @@
       "pub_date": "2026-12-02",
       "summary": "",
       "first_seen": "2026-11-29T05:02+00:00"
+    },
+    {
+      "id": "00f37c27b384af527bf49f253431b025",
+      "title": "2026第二十四届中国广州国际汽车展览会 11月27日",
+      "link": "http://www.eshow365.com/zhanhui/html/214296_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2026-12-02",
+      "summary": "",
+      "first_seen": "2026-11-29T19:49+00:00"
+    },
+    {
+      "id": "576944ba246dcb421bf1bd68d310eaac",
+      "title": "2026第20届中国（深圳）国际物流与供应链博览会 12月2日",
+      "link": "http://www.eshow365.com/zhanhui/html/195157_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2026-12-02",
+      "summary": "",
+      "first_seen": "2026-11-29T19:49+00:00"
+    },
+    {
+      "id": "c407e7c2cf8e6ebbdbd74306fe6b35a6",
+      "title": "2026第三十三届中国国际电力设备及技术展览会 12月3日",
+      "link": "http://www.eshow365.com/zhanhui/html/199806_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2026-12-02",
+      "summary": "",
+      "first_seen": "2026-11-29T19:49+00:00"
+    },
+    {
+      "id": "6f56b86c05103478cb4b1cdd672f48ce",
+      "title": "2026第二十七届国际模具、金属加工、橡塑胶及包装展 12月3日",
+      "link": "http://www.eshow365.com/zhanhui/html/214319_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2026-12-02",
+      "summary": "",
+      "first_seen": "2026-11-29T19:49+00:00"
+    },
+    {
+      "id": "33212c8f014bbe4c4368d5729db25f72",
+      "title": "2026第三十二届广州酒店用品展览会 12月18日",
+      "link": "http://www.eshow365.com/zhanhui/html/210686_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2026-12-02",
+      "summary": "",
+      "first_seen": "2026-11-29T19:49+00:00"
+    },
+    {
+      "id": "e5f574eb0fc802a824945b1957056964",
+      "title": "广告",
+      "link": "http://www.eshow365.com/zhanhui/html/199810_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2026-12-02",
+      "summary": "",
+      "first_seen": "2026-11-29T19:49+00:00"
     },
     {
       "id": "c827f5f7b68b679c5da2837bcf45ecb7",
@@ -3430,5 +3502,5 @@
       "first_seen": "2026-09-06T02:25+00:00"
     }
   ],
-  "last_run": "2026-11-29T05:02+00:00"
+  "last_run": "2026-11-29T19:49+00:00"
 }
