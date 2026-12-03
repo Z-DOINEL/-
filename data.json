@@ -1954,6 +1954,15 @@
       "first_seen": "2026-11-25T20:56+00:00"
     },
     {
+      "id": "02d83d256945ea955c68c7bc18af1980",
+      "title": "2026第39届黑龙江植保信息交流暨农药械交易会",
+      "link": "http://www.eshow365.com/zhanhui/html/200376_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2026-12-12",
+      "summary": "",
+      "first_seen": "2026-12-03T14:19+00:00"
+    },
+    {
       "id": "a827d23e5f772c911a9d97ab6dc8def1",
       "title": "2026北京(冬季)国际璀璨珠宝首饰展览会会（海",
       "link": "http://www.eshow365.com/zhanhui/html/200168_0.html",
@@ -2332,6 +2341,33 @@
       "first_seen": "2026-11-21T18:34+00:00"
     },
     {
+      "id": "b3cdfa2247aec3ce18bc6af154826b84",
+      "title": "2027第12届上海CME国际机床展览会（华机展）",
+      "link": "http://www.eshow365.com/zhanhui/html/199800_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2027-03-01",
+      "summary": "",
+      "first_seen": "2026-12-03T14:19+00:00"
+    },
+    {
+      "id": "95cc4b2c8a1747bc201747cd8a72c490",
+      "title": "2027第十一届上海私域新渠道爆品团长大会 暨",
+      "link": "http://www.eshow365.com/zhanhui/html/209681_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2027-03-01",
+      "summary": "",
+      "first_seen": "2026-12-03T14:19+00:00"
+    },
+    {
+      "id": "026f0ced6669ecbe144900fb8c1e2f7d",
+      "title": "2027第35届中国华东进出口商品交易会（华交会",
+      "link": "http://www.eshow365.com/zhanhui/html/213052_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2027-03-01",
+      "summary": "",
+      "first_seen": "2026-12-03T14:19+00:00"
+    },
+    {
       "id": "3f6bce6a6038292124e883b119d8f83f",
       "title": "2026第十一届先进材料产业博览会",
       "link": "http://www.eshow365.com/zhanhui/html/207545_0.html",
@@ -2447,6 +2483,24 @@
       "pub_date": "2027-03-06",
       "summary": "",
       "first_seen": "2026-11-28T05:53+00:00"
+    },
+    {
+      "id": "1b14abdd643c4ba0eaf1f8b682db204c",
+      "title": "2027第34届中国（温州）国际工业博览会（WIE",
+      "link": "http://www.eshow365.com/zhanhui/html/214429_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2027-03-06",
+      "summary": "",
+      "first_seen": "2026-12-03T14:19+00:00"
+    },
+    {
+      "id": "cdf639de7697a4474e1445172c816a38",
+      "title": "2027（春）深圳国际家纺布艺暨家居装饰展览会",
+      "link": "http://www.eshow365.com/zhanhui/html/214308_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2027-03-07",
+      "summary": "",
+      "first_seen": "2026-12-03T14:19+00:00"
     },
     {
       "id": "6f8e1c2c41e67631f1035ebfc7aa5e81",
@@ -3466,5 +3520,5 @@
       "first_seen": "2026-09-06T02:25+00:00"
     }
   ],
-  "last_run": "2026-12-02T09:57+00:00"
+  "last_run": "2026-12-03T14:19+00:00"
 }
