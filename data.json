@@ -1450,6 +1450,24 @@
       "first_seen": "2026-12-11T05:07+00:00"
     },
     {
+      "id": "8e89ec43f9bbcb0d25067a9ac4c8ae25",
+      "title": "2026中国(深圳)国际秋季茶产业博览会（华巨臣",
+      "link": "http://www.eshow365.com/zhanhui/html/195092_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "",
+      "summary": "",
+      "first_seen": "2026-12-17T17:31+00:00"
+    },
+    {
+      "id": "188a49e2680529c687ba03688cf7d187",
+      "title": "2026长江航运工程装备与技术（宜昌）博览会",
+      "link": "http://www.eshow365.com/zhanhui/html/200223_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "",
+      "summary": "",
+      "first_seen": "2026-12-17T17:31+00:00"
+    },
+    {
       "id": "55a043f4d6d62edba9e7005c89dc82ac",
       "title": "2026第三十二届广州酒店用品展览会",
       "link": "http://www.eshow365.com/zhanhui/html/210686_0.html",
@@ -1540,6 +1558,15 @@
       "first_seen": "2026-10-26T18:05+00:00"
     },
     {
+      "id": "994a6b69d1a77b3d8420ca1dc228a723",
+      "title": "2026第25届中国（徐州）国际电池及储能技术展",
+      "link": "http://www.eshow365.com/zhanhui/html/201395_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2026-12-24",
+      "summary": "",
+      "first_seen": "2026-12-17T17:31+00:00"
+    },
+    {
       "id": "badf130cb8afee633e37e6502bfbc053",
       "title": "2026年杭州国际珠宝玉石博览会（华巨臣珠宝展",
       "link": "http://www.eshow365.com/zhanhui/html/213046_0.html",
@@ -1567,6 +1594,15 @@
       "first_seen": "2026-12-02T09:57+00:00"
     },
     {
+      "id": "36d262b51bf0c27c20da1b02e998b23b",
+      "title": "2027第十三届西宁年货会",
+      "link": "http://www.eshow365.com/zhanhui/html/214198_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2026-12-31",
+      "summary": "",
+      "first_seen": "2026-12-17T17:31+00:00"
+    },
+    {
       "id": "b1581d73f6625c1c264e1af6d489ef4d",
       "title": "2027北京国际商业航天展览会",
       "link": "http://www.eshow365.com/zhanhui/html/199912_0.html",
@@ -1583,6 +1619,15 @@
       "pub_date": "2027-01-07",
       "summary": "",
       "first_seen": "2026-11-18T19:54+00:00"
+    },
+    {
+      "id": "6477ab017d4f2dbf34ef58dae0599b28",
+      "title": "2027北京国际商业航天展览会",
+      "link": "http://www.eshow365.com/zhanhui/html/216693_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2027-01-07",
+      "summary": "",
+      "first_seen": "2026-12-17T17:31+00:00"
     },
     {
       "id": "a0d58322f45374321d9e6d2d591bfb9a",
@@ -1862,6 +1907,15 @@
       "pub_date": "2027-02-26",
       "summary": "",
       "first_seen": "2026-11-26T06:24+00:00"
+    },
+    {
+      "id": "bb2a9cb4bdf1ea30980eabc88ba156d4",
+      "title": "2027 RVSHOW第29届上海国际房车露营展",
+      "link": "http://www.eshow365.com/zhanhui/html/216686_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2027-02-26",
+      "summary": "",
+      "first_seen": "2026-12-17T17:31+00:00"
     },
     {
       "id": "c20be5276ffde2c605d927bfe475c7fb",
@@ -2557,6 +2611,15 @@
       "first_seen": "2026-11-04T19:16+00:00"
     },
     {
+      "id": "ab7ad42c387ff0a59798edbb1c9bc014",
+      "title": "2027第十二届深圳国际空气压缩技术展览会",
+      "link": "http://www.eshow365.com/zhanhui/html/200238_0.html",
+      "source": "展会门户：E展网",
+      "pub_date": "2027-03-24",
+      "summary": "",
+      "first_seen": "2026-12-17T17:31+00:00"
+    },
+    {
       "id": "d1cbc63cd27c931702b29ffb47dece76",
       "title": "2027第二十四届中国青岛国际金属加工技术设备",
       "link": "http://www.eshow365.com/zhanhui/html/210911_0.html",
@@ -3187,5 +3250,5 @@
       "first_seen": "2026-09-06T02:25+00:00"
     }
   ],
-  "last_run": "2026-12-17T04:16+00:00"
+  "last_run": "2026-12-17T17:31+00:00"
 }
